@@ -1,0 +1,63 @@
+{
+  "name": "paseo-terminal-claude",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Use your local Claude Code CLI inside Paseo on Windows, with tool approvals, live sessions, and no edits to ~/.claude/settings.json.",
+  "license": "MIT",
+  "scripts": {
+    "build:sdk": "node tools/build-sdk.mjs"
+  },
+  "dependencies": {
+    "@getpaseo/client": "0.17.4"
+  },
+  "engines": {
+    "node": ">=22.18.0 <23.0.0 || >=23.6.0"
+  },
+  "os": [
+    "win32"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cheng-er/terminal-claude-provider.git",
+    "directory": "stage/terminal-chat"
+  },
+  "homepage": "https://github.com/cheng-er/terminal-claude-provider",
+  "bugs": {
+    "url": "https://github.com/cheng-er/terminal-claude-provider/issues"
+  },
+  "keywords": [
+    "paseo",
+    "paseo-plugin",
+    "claude",
+    "claude-code",
+    "windows"
+  ],
+  "files": [
+    "assets",
+    "client",
+    "hook",
+    "maintenance",
+    "plugin",
+    "provider",
+    "runtime",
+    "sdk",
+    "server",
+    "shared",
+    "tools",
+    "vendor",
+    "*.mjs",
+    "*.ts",
+    "*.tsx",
+    "paseo-plugin.json",
+    "npm-shrinkwrap.json",
+    "OVERVIEW.md",
+    "OVERVIEW.zh-CN.md",
+    "README.md",
+    "LICENSE",
+    "MANAGED.md",
+    "!vendor/node_modules/**",
+    "!server/legacy-history/**",
+    "!server/trusted-roots-location.ts",
+    "!.instance-nonce.json"
+  ]
+}

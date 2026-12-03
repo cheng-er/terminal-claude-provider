@@ -1,0 +1,16 @@
+{
+  "id": "terminal-claude-provider",
+  "name": "Terminal Claude",
+  "description": "Use your local Claude Code CLI inside Paseo on Windows, with tool approvals, live sessions, and no edits to ~/.claude/settings.json.",
+  "icon": "assets/icon.png",
+  "build": [["node", "tools/stamp-instance.mjs"]],
+  "requirements": {
+    "paseo": ">=0.16.2"
+  },
+  "translations": {
+    "zh-CN": {
+      "name": "终端 Claude",
+      "description": "在 Windows 版 Paseo 里直接用本机官方 Claude Code CLI，支持交互审批和会话接回，不修改 ~/.claude/settings.json。"
+    }
+  }
+}

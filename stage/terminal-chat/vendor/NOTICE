@@ -1,0 +1,6 @@
+Paseo 0.17.4. Copyright Mohamed Boudra. Apache-2.0, see LICENSE.
+
+The files task-state.mjs, provider-notices.mjs, and claude-model-manifest.mjs were copied byte-for-byte from Paseo.
+The files claude-usage-rules.mjs and claude-thinking-rules.mjs were adapted from claude/agent.js using vendor-sync.mjs to extract rules and rewrite exports. Each adapted file carries its own Apache-2.0 modification notice.
+
+The upstream agent hash and shipped file hashes are recorded in VERSION.json.

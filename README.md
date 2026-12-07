@@ -14,12 +14,12 @@ As of Dec 7, 2026 (`claude.exe 2.1.337`, `@anthropic-ai/claude-agent-sdk 0.3.326
 
 ![5-hour quota benchmark: Agent SDK and claude -p vs Paseo built-in vs Terminal Claude](docs/images/benchmark-2026-12-07.png)
 
-| Arm | Launch Surface | Transcript `entrypoint` | Opus 5.5 API-Equiv | 5h Meter | 5h Delta | 5h Pts / $10 | Ratio vs `cli` | Weekly |
-|---|---|---|---:|---|---:|---:|---:|---|
-| Agent SDK default | `@anthropic-ai/claude-agent-sdk 0.3.326` (no env override) | `sdk-ts` | $10.50 | `23% → 34%` | **+11%** | **10.47** | **2.22×** | `19% → 20%` |
-| Unmodified `claude -p` | Direct headless print mode | `sdk-cli` | $10.46 | `3% → 13%` | **+10%** | **9.56** | **2.03×** | `17% → 18%` |
-| Paseo `0.19.1` built-in | Same Agent SDK + `CLAUDE_CODE_ENTRYPOINT=Paseo` (`getpaseo/paseo#7976`) | `Paseo` | $10.51 | `18% → 23%` | **+5%** | **4.76** | **1.01×** | `19% → 19%` |
-| **Terminal Claude plugin** | **Real interactive `claude.exe` (zero env override)** | **`cli`** | **$10.61** | **`13% → 18%`** | **+5%** | **4.71** | **1.00×** | `18% → 19%` |
+| Arm | Launch Surface | Entrypoint | API-Equiv | 5h Usage Delta | Ratio vs `cli` |
+|---|---|---|---:|---|---:|
+| Agent SDK default | `@anthropic-ai/claude-agent-sdk 0.3.326` (no env override) | `sdk-ts` | $10.50 | **+11%** (`23% → 34%`) | **2.22×** (`10.47/$10`) |
+| Unmodified `claude -p` | Direct headless print mode | `sdk-cli` | $10.46 | **+10%** (`3% → 13%`) | **2.03×** (`9.56/$10`) |
+| Paseo `0.19.1` built-in | Same SDK + `CLAUDE_CODE_ENTRYPOINT=Paseo` (`getpaseo/paseo#7976`) | `Paseo` | $10.51 | **+5%** (`18% → 23%`) | **1.01×** (`4.76/$10`) |
+| **Terminal Claude** | **Real interactive `claude.exe` (zero env override)** | **`cli`** | **$10.61** | **+5%** (`13% → 18%`) | **1.00×** (`4.71/$10`) |
 
 Paseo's `CLAUDE_CODE_ENTRYPOINT=Paseo` override drops Agent SDK burn back to 1× today, though overriding an undocumented environment variable remains an open policy question (`anthropics/claude-code#107106`, alongside `#97074`). Terminal Claude avoids env-var overrides altogether by driving your local interactive `claude.exe` directly (`entrypoint: "cli"`).
 

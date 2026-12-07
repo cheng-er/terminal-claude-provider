@@ -1,0 +1,16 @@
+{
+  "id": "terminal-claude-provider",
+  "name": "Terminal Claude",
+  "description": "Run your local interactive Claude Code CLI in Paseo on Windows — avoids faster quota burn from Agent SDK or claude -p, with tool approvals, live sessions, and no edits to ~/.claude/settings.json.",
+  "icon": "assets/icon.png",
+  "build": [["node", "tools/stamp-instance.mjs"]],
+  "requirements": {
+    "paseo": ">=0.16.2"
+  },
+  "translations": {
+    "zh-CN": {
+      "name": "终端 Claude",
+      "description": "在 Windows 版 Paseo 里直接运行本机交互式官方 Claude Code CLI，避免 SDK 或 -p 带来的额度过快消耗，支持交互审批和会话接回，不修改 ~/.claude/settings.json。"
+    }
+  }
+}

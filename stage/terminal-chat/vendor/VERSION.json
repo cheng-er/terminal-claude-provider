@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "sourcePath": "C:\\Program Files\\Paseo\\resources\\app.asar",
+  "paseoVersion": "0.17.4",
+  "sdkArtifact": "sdk/manifest.json",
+  "files": {
+    "claude-usage-rules.mjs": "a68b93447c71c21acca5f6fa0b4b97116347538ce3b998bdeac6fd341e2c7733",
+    "claude-thinking-rules.mjs": "fe6ab8f642dfd07e7e6fe1abdd78531c5cde8712c9de344df29978562bda84cb",
+    "provider-notices.mjs": "deb1506a72ca7529601def3f452424773c27d1d83bbb0ec7ed615f4eb98246d3",
+    "task-state.mjs": "514e17f1f0ea7700a74f7ed52be65cf0370195a8b1bc9860f0fcf715ef424433",
+    "LICENSE": "79d5aedce6aa0adc547336dc1bd34c5cc9308ba110fac7079ed97515ee573ad3",
+    "claude-model-manifest.mjs": "89afcd11189faa7374c946a98b7d3dc66ed8df22ccf071ce0388c6ceeb3d3391",
+    "NOTICE": "86eec200821a07cc3c1b414557030d05bec10e32269af05d0eddc3195a307c50"
+  },
+  "pureRules": {
+    "source": "Paseo 0.17.4 read-only source",
+    "sourceAgentSha256": "0704976c4bc7ba6280d94e021b7c84d6599a058a0bddb7d5a610e46c260b4a65",
+    "modelManifestSha256": "89afcd11189faa7374c946a98b7d3dc66ed8df22ccf071ce0388c6ceeb3d3391",
+    "entries": [
+      "claude-usage-rules.mjs",
+      "claude-thinking-rules.mjs",
+      "provider-notices.mjs",
+      "task-state.mjs",
+      "claude-model-manifest.mjs"
+    ]
+  }
+}
